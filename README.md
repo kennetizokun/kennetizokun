@@ -44,4 +44,4 @@ I'm excited to connect with developers, contribute to meaningful projects, and t
 
 ### 🤝 Let's Connect
 
-[🔗 LinkedIn](https://www.linkedin.com/in/kenneth-izokun/) · [📧 Email](mailto:kennetizokun@gmail.com) · [🔗 Portfolio](https://kennethizokun) 
+[🔗 LinkedIn](https://www.linkedin.com/in/kenneth-izokun/) · [📧 Email](mailto:kennetizokun@gmail.com) · [🔗 Portfolio](https://kennethizokun.com) 
