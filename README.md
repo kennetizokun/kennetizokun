@@ -6,7 +6,7 @@ I'm a **Frontend Developer** passionate about building clean, responsive, and us
 
 - 🎓 **Education:** Diploma in Software Engineering, AltSchool Africa — November 2026.
 - 💻 **Focus:** Frontend development and building accessible, responsive web experiences.
-- 🛠️ **Tech stack:** HTML, CSS, JavaScript, React, TypeScript, and Tailwind CSS.
+- 🛠️ **Tech stack:** HTML, CSS, JavaScript, React, Next.js TypeScript, and Tailwind CSS.
 - 🚀 **Currently building:** Practical applications that solve real problems and strengthen my engineering skills.
 - 🤝 **Open to:** Junior frontend roles, internships, hackathons, and open-source contributions.
 - 🌱 **Always exploring:** Better ways to write maintainable code, build reusable components, and create great user experiences.
